@@ -1,5 +1,8 @@
 Below is a summary of the the main features/bug fixes in the most recent releases.
 
+## v2.0.1-Preview
+Updated StackExchange.Redis.StrongName to version 1.0.481 from 1.0.394. Due to clustering related bugs in version 1.0.394.
+
 ## v2.0.0-Preview
 
 This release contains a breaking change from '1.*' versions in the format of key names used to store session data.  In order to support Redis Clusters, key names now include brackets. As a result of this change, existing session data will not be recognized by this session state provider. 
