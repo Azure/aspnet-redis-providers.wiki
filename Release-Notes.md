@@ -2,6 +2,9 @@ Below is a summary of the the main features/bug fixes in the most recent release
 
 ## Session State Provider Release Notes
 
+### v2.1.0
+Minor bug fixes. Updated StackExchange.Redis.StrongName to version 1.0.488 from 1.0.481. 
+
 ### v2.0.1-Preview
 Updated StackExchange.Redis.StrongName to version 1.0.481 from 1.0.394. Due to clustering related bugs in version 1.0.394.
 
@@ -10,6 +13,9 @@ V2.* versions of this package contain a **breaking change** from '1.*' versions 
 [Details and migration information](https://github.com/Azure/aspnet-redis-providers/wiki/v2.0.0-Breaking-Change-Details)
 
 ## Output Cache Provider Release Notes
+
+### v1.6.6
+Updated StackExchange.Redis.StrongName to version 1.0.488 from 1.0.481. 
 
 ### v1.6.5
 Updated StackExchange.Redis.StrongName to version 1.0.481 from 1.0.394. Due to clustering related bugs in version 1.0.394.
