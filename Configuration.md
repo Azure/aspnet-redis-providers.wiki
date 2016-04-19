@@ -2,23 +2,22 @@
 
 All parameters values will be used as key to find actual value from appSettings. If it is not found inside appSettings than literal value provided inside appSettings will be used as it is. Add actual value as appSettings like below.
 
-<appSettings>
-  <add key="SomeHostKey" value="actual host value" />
-  <add key="SomeAccessKey" value="actual access key" />
-</appSettings>
+    <appSettings>
+        <add key="SomeHostKey" value="actual host value" />
+        <add key="SomeAccessKey" value="actual access key" />
+    </appSettings>
 
-In web.config use above key as parameter value instead of actual value.  
-
-For example, 
-<sessionState mode="Custom" customProvider="MySessionStateStore">
-    <providers>
-        <add type = "Microsoft.Web.Redis.RedisSessionStateProvider"
-             name = "MySessionStateStore" 
-             host = "SomeHostKey"
-             accessKey = "SomeAccessKey"
-             ssl = "true"/>
-    </providers>
-</sessionState>
+In web.config use above key as parameter value instead of actual value. For example, 
+    
+    <sessionState mode="Custom" customProvider="MySessionStateStore">
+        <providers>
+            <add type = "Microsoft.Web.Redis.RedisSessionStateProvider"
+                 name = "MySessionStateStore" 
+                 host = "SomeHostKey"
+                 accessKey = "SomeAccessKey"
+                 ssl = "true"/>
+        </providers>
+    </sessionState>`
 
 #### host [String]
 The IP address or host name of your Redis server. By default it’s localhost. 
@@ -45,41 +44,46 @@ This value will be used to set 'SyncTimeout' when creating StackExchange.Redis.C
 'connectionString' literal value will be used as key to fetch actual string from AppSettings if it exists. If not found inside AppSettings than literal value will be used as key to fetch actual string from web.config ConnectionString section if it exists. If it does not exists in AppSettings or web.config ConnectionString section than literal value will be used as it is as a "ConnectionString" when creating StackExchange.Redis.ConnectionMultiplexer.
 
 Example 1:
-<connectionStrings>
-    <add name="MyRedisConnectionString" connectionString="mycache.redis.cache.windows.net:6380,password=DabHPh21v1NBNB3+oVD8Onkzl0E9NvSQ3Uh07TaEknE=,ssl=True,abortConnect=False" />
-</connectionStrings>
+    
+    <connectionStrings>
+        <add name="MyRedisConnectionString" connectionString="mycache.redis.cache.windows.net:6380,password=DabHPh21v1NBNB3+oVD8Onkzl0E9NvSQ3Uh07TaEknE=,ssl=True,abortConnect=False" />
+    </connectionStrings>
 
 In web.config use above key as parameter value instead of actual value.  
-<sessionState mode="Custom" customProvider="MySessionStateStore">
-    <providers>
-        <add type = "Microsoft.Web.Redis.RedisSessionStateProvider"
-             name = "MySessionStateStore" 
-             connectionString = "MyRedisConnectionString"/>
-    </providers>
-</sessionState>
+    
+    <sessionState mode="Custom" customProvider="MySessionStateStore">
+        <providers>
+            <add type = "Microsoft.Web.Redis.RedisSessionStateProvider"
+                 name = "MySessionStateStore" 
+                 connectionString = "MyRedisConnectionString"/>
+        </providers>
+    </sessionState>
 
 Example 2:
-<appSettings>
-  <add key="MyRedisConnectionString" value="mycache.redis.cache.windows.net:6380,password=DabHPh21v1NBNB3+oVD8Onkzl0E9NvSQ3Uh07TaEknE=,ssl=True,abortConnect=False" />
-</appSettings>
+    
+    <appSettings>
+        <add key="MyRedisConnectionString" value="mycache.redis.cache.windows.net:6380,password=DabHPh21v1NBNB3+oVD8Onkzl0E9NvSQ3Uh07TaEknE=,ssl=True,abortConnect=False" />
+    </appSettings>
 
 In web.config use above key as parameter value instead of actual value.  
-<sessionState mode="Custom" customProvider="MySessionStateStore">
-    <providers>
-        <add type = "Microsoft.Web.Redis.RedisSessionStateProvider"
-             name = "MySessionStateStore" 
-             connectionString = "MyRedisConnectionString"/>
-    </providers>
-</sessionState>
+
+    <sessionState mode="Custom" customProvider="MySessionStateStore">
+        <providers>
+            <add type = "Microsoft.Web.Redis.RedisSessionStateProvider"
+                 name = "MySessionStateStore" 
+                 connectionString = "MyRedisConnectionString"/>
+        </providers>
+    </sessionState>
 
 Example 3:
-<sessionState mode="Custom" customProvider="MySessionStateStore">
-    <providers>
-        <add type = "Microsoft.Web.Redis.RedisSessionStateProvider"
-             name = "MySessionStateStore" 
-             connectionString = "mycache.redis.cache.windows.net:6380,password=DabHPh21v1NBNB3+oVD8Onkzl0E9NvSQ3Uh07TaEknE=,ssl=True,abortConnect=False"/>
-    </providers>
-</sessionState>
+    
+    <sessionState mode="Custom" customProvider="MySessionStateStore">
+        <providers>
+            <add type = "Microsoft.Web.Redis.RedisSessionStateProvider"
+                 name = "MySessionStateStore" 
+                 connectionString = "mycache.redis.cache.windows.net:6380,password=DabHPh21v1NBNB3+oVD8Onkzl0E9NvSQ3Uh07TaEknE=,ssl=True,abortConnect=False"/>
+        </providers>
+    </sessionState>
 
 
 #### settingsClassName [String]
@@ -90,10 +94,10 @@ Using 'settingsClassName' and 'settingsMethodName' to provide connection string:
 #### loggingMethodName [String]
 This will allow you to debug your application by providing logs from Session State/Output Cache along with logs from StackExchange.Redis. 'loggingClassName' should be assembly qualified class name that contains method specified by 'loggingMethodName'. 'loggingMethodName' should be public, static, should not take any parameters and should have a return type of 'System.IO.TextWriter'.
 
-#### applicationName = "" [String] (This parameter is only available for Session State Provider)
+#### applicationName (This parameter is only available for Session State Provider) [String] 
 It is possible that customer is using same Redis Cache for difference purpose. To make sure that session key do not collied with other we try to prifix it with application name. Default is ModuleName of current process or "/".
 
-#### throwOnError [true|false] (This parameter is only available for Session State Provider)
+#### throwOnError (This parameter is only available for Session State Provider) [true|false] 
 Whether or not to throw an exception when some error occurs. The default is true. 
 
 When we talk to developers about the current available ASP.NET session state providers, one of the top complaints is that with the current available session state providers, if an error occurs during a session operation, the session state provider will throw an exception, which will blow up the entire application. 
@@ -102,7 +106,7 @@ We want to address this in a way that it won’t surprise existing ASP.NET sessi
 
 If you set throwOnError to false, then instead of throwing an exception when some error occurs, it will fail silently. If you need to check if there was some error and if there was one, what the exception was, you can check it using static property "Microsoft.Web.Redis.RedisSessionStateProvider.LastException"
 
-#### retryTimeoutInMilliseconds [number] (This parameter is only available for Session State Provider)
+#### retryTimeoutInMilliseconds (This parameter is only available for Session State Provider) [number] 
 How long it will retry when an operation fails. Default is 5000.
 
 We also want to provide some retry logic to simplify the case where some session operation should retry on failure because of things like network glitch. At the same time, we also heard from developers that they want the ability to control the retry timeout or opt-out of retry entirely because they know retry won’t solve the issue in their cases. 
