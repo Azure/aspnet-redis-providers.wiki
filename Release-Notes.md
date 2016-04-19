@@ -3,11 +3,17 @@ Below is a summary of the the main features/bug fixes in the most recent release
 ## Session State Provider Release Notes
 
 ### v2.2.0
-'connectionString' can be provider in multiple ways now. You can use either 'connectionString' OR  both 'settingsClassName' and 'settingsMethodName' to provide connection string but not both.
+Redis ConnectionString ('connectionString') can be provided in the following ways:
+You can use only one of the following: 'connectionString' OR 'settingsClassName' to provide connection string.
 
-Using 'settingsClassName' and 'settingsMethodName' to provide connection string: 'settingsClassName' should be assembly qualified class name that contains method specified by  'settingsMethodName'. 'settingsMethodName' should be public, static, should not take any parameters and should have a return type of 'String', which is basically actual connection string value. You can get connection string from anywhere in this method.
+#### Using 'connectionString' parameter to provide connection string. 
+1. 'connectionString' literal value will map to an AppSetting Key. The value of the AppSetting Key will be the connectionstring.
+2. If AppSetting is not found, 'connectionString' literal value will map to the name of the ConnectionString in the connectionstring section. 
+3. If the ConnectionString is not found in the connectionStrings section, then the literal value of 'connectionString' will be used as it is.
 
-Alternatively, you can use 'connectionString' parameter. 'connectionString' literal value will be used as key to fetch actual string from AppSettings if it exists. If not found inside AppSettings than literal value will be used as key to fetch actual string from web.config ConnectionString section if it exists. If it does not exists in AppSettings or web.config ConnectionString section than literal value will be used as it is as a connection string.
+#### Using 'settingsClassName' and 'settingsMethodName' to provide connection string
+'settingsClassName' should be a fully qualified class name that contains method specified by 'settingsMethodName'. 'settingsMethodName' should be public, static, should not take any parameters and should have a return type of 'String', which is basically actual connection string value. You can get connection string from anywhere in this method.
+
 
 ### v2.1.0
 Minor bug fixes. Updated StackExchange.Redis.StrongName to version 1.0.488 from 1.0.481. 
@@ -28,8 +34,13 @@ Updated StackExchange.Redis.StrongName to version 1.0.488 from 1.0.481.
 Updated StackExchange.Redis.StrongName to version 1.0.481 from 1.0.394. Due to clustering related bugs in version 1.0.394.
 
 ### v1.7.0
-'connectionString' can be provider in multiple ways now. You can use either 'connectionString' OR  both 'settingsClassName' and 'settingsMethodName' to provide connection string but not both.
+Redis ConnectionString ('connectionString') can be provided in the following ways:
+You can use only one of the following: 'connectionString' OR 'settingsClassName' to provide connection string.
 
-Using 'settingsClassName' and 'settingsMethodName' to provide connection string: 'settingsClassName' should be assembly qualified class name that contains method specified by  'settingsMethodName'. 'settingsMethodName' should be public, static, should not take any parameters and should have a return type of 'String', which is basically actual connection string value. You can get connection string from anywhere in this method.
+#### Using 'connectionString' parameter to provide connection string. 
+1. 'connectionString' literal value will map to an AppSetting Key. The value of the AppSetting Key will be the connectionstring.
+2. If AppSetting is not found, 'connectionString' literal value will map to the name of the ConnectionString in the connectionstring section. 
+3. If the ConnectionString is not found in the connectionStrings section, then the literal value of 'connectionString' will be used as it is.
 
-Alternatively, you can use 'connectionString' parameter. 'connectionString' literal value will be used as key to fetch actual string from AppSettings if it exists. If not found inside AppSettings than literal value will be used as key to fetch actual string from web.config ConnectionString section if it exists. If it does not exists in AppSettings or web.config ConnectionString section than literal value will be used as it is as a connection string.
+#### Using 'settingsClassName' and 'settingsMethodName' to provide connection string
+'settingsClassName' should be a fully qualified class name that contains method specified by 'settingsMethodName'. 'settingsMethodName' should be public, static, should not take any parameters and should have a return type of 'String', which is basically actual connection string value. You can get connection string from anywhere in this method.

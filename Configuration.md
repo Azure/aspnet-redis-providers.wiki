@@ -44,6 +44,44 @@ This value will be used to set 'SyncTimeout' when creating StackExchange.Redis.C
 #### connectionString (Valid StackExchange.Redis connection string) [String]
 'connectionString' literal value will be used as key to fetch actual string from AppSettings if it exists. If not found inside AppSettings than literal value will be used as key to fetch actual string from web.config ConnectionString section if it exists. If it does not exists in AppSettings or web.config ConnectionString section than literal value will be used as it is as a "ConnectionString" when creating StackExchange.Redis.ConnectionMultiplexer.
 
+Example 1:
+<connectionStrings>
+    <add name="MyRedisConnectionString" connectionString="actual connection string" />
+</connectionStrings>
+
+In web.config use above key as parameter value instead of actual value.  
+<sessionState mode="Custom" customProvider="MySessionStateStore">
+    <providers>
+        <add type = "Microsoft.Web.Redis.RedisSessionStateProvider"
+             name = "MySessionStateStore" 
+             connectionString = "MyRedisConnectionString"/>
+    </providers>
+</sessionState>
+
+Example 2:
+<appSettings>
+  <add key="MyRedisConnectionString" value="actual connection string" />
+</appSettings>
+
+In web.config use above key as parameter value instead of actual value.  
+<sessionState mode="Custom" customProvider="MySessionStateStore">
+    <providers>
+        <add type = "Microsoft.Web.Redis.RedisSessionStateProvider"
+             name = "MySessionStateStore" 
+             connectionString = "MyRedisConnectionString"/>
+    </providers>
+</sessionState>
+
+Example 3:
+<sessionState mode="Custom" customProvider="MySessionStateStore">
+    <providers>
+        <add type = "Microsoft.Web.Redis.RedisSessionStateProvider"
+             name = "MySessionStateStore" 
+             connectionString = "actual connection string"/>
+    </providers>
+</sessionState>
+
+
 #### settingsClassName [String]
 #### settingsMethodName [String]
 Using 'settingsClassName' and 'settingsMethodName' to provide connection string: 'settingsClassName' should be assembly qualified class name that contains method specified by  'settingsMethodName'. 'settingsMethodName' should be public, static, should not take any parameters and should have a return type of 'String', which is basically actual connection string value. You can get connection string from anywhere in this method.
