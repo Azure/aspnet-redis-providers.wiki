@@ -108,6 +108,7 @@ If you set throwOnError to false, then instead of throwing an exception when som
 
 #### retryTimeoutInMilliseconds (This parameter is only available for Session State Provider) [number] 
 How long it will retry when an operation fails. Default is 5000.
+retrytimeoutInMilliseconds should be higher that operationTimeoutinMilliseonds, otherwise the provider won't retry.
 
 We also want to provide some retry logic to simplify the case where some session operation should retry on failure because of things like network glitch. At the same time, we also heard from developers that they want the ability to control the retry timeout or opt-out of retry entirely because they know retry won’t solve the issue in their cases. 
 
