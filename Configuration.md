@@ -1,5 +1,11 @@
 ## How to use configuration parameters of Session State Provider and Output Cache Provider
 
+There are certain settings that are specific to session state provider (like applicationName, throwOnError, retryTimeoutInMilliseconds, databaseId, settingsClassName, settingsMethodName, loggingClassName, loggingMethodName). 
+
+“connectionString” must be a valid StackExchange.Redis connection string. No matter how you are passing connection string (either by providing in web.config or by returning from settingsMethodName), You can’t provide session state specific parameters through connectionString. 
+
+Only way to provide parameters (applicationName, throwOnError, retryTimeoutInMilliseconds, databaseId, settingsClassName, settingsMethodName, loggingClassName, loggingMethodName) is either through web.config or through AppSettings. 
+
 All parameters values will be used as key to find actual value from appSettings. If it is not found inside appSettings than literal value provided inside appSettings will be used as it is. Add actual value as appSettings like below.
 
     <appSettings>
