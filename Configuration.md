@@ -48,6 +48,8 @@ This value will be used to set 'ConnectTimeout' when creating StackExchange.Redi
 This value will be used to set 'SyncTimeout' when creating StackExchange.Redis.ConnectionMultiplexer. Default is whatever provided by StackExchange.Redis.
 
 #### connectionString (Valid StackExchange.Redis connection string) [String]
+'connectionString' must be a valid StackExchange.Redis connection string which means it can provide values for parameters like 'host', 'port', 'accessKey', 'ssl' and other valid StackExchange.Redis parameters. 
+
 'connectionString' literal value will be used as key to fetch actual string from AppSettings if it exists. If not found inside AppSettings than literal value will be used as key to fetch actual string from web.config ConnectionString section if it exists. If it does not exists in AppSettings or web.config ConnectionString section than literal value will be used as it is as a "ConnectionString" when creating StackExchange.Redis.ConnectionMultiplexer.
 
 Example 1:
