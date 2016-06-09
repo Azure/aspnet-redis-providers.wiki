@@ -32,6 +32,7 @@ The password of your Redis server when Redis authorization is enabled. By defaul
 Whether to connect to Redis server via ssl or not. By default is false because Redis doesn’t support SSL out of the box. If you are using Azure Redis Cache which supports SSL out of the box,  be sure to set this to true to improve security. 
 
 #### databaseId [number]
+Only way to provide this parameter is either through web.config or through AppSettings. 
 Specify which database to use from Redis. Default is 0.
 
 #### connectionTimeoutInMilliseconds [number]
@@ -88,16 +89,23 @@ Example 3:
 
 #### settingsClassName [String]
 #### settingsMethodName [String]
+Only way to provide this parameter is either through web.config or through AppSettings. 
+
 Using 'settingsClassName' and 'settingsMethodName' to provide connection string: 'settingsClassName' should be assembly qualified class name that contains method specified by  'settingsMethodName'. 'settingsMethodName' should be public, static, should not take any parameters and should have a return type of 'String', which is basically actual connection string value. You can get connection string from anywhere in this method.
 
 #### loggingClassName [String]
 #### loggingMethodName [String]
+Only way to provide this parameter is either through web.config or through AppSettings. 
+
 This will allow you to debug your application by providing logs from Session State/Output Cache along with logs from StackExchange.Redis. 'loggingClassName' should be assembly qualified class name that contains method specified by 'loggingMethodName'. 'loggingMethodName' should be public, static, should not take any parameters and should have a return type of 'System.IO.TextWriter'.
 
 #### applicationName (This parameter is only available for Session State Provider) [String] 
+Only way to provide this parameter is either through web.config or through AppSettings. 
 It is possible that customer is using same Redis Cache for difference purpose. To make sure that session key do not collied with other we try to prifix it with application name. Default is ModuleName of current process or "/".
 
 #### throwOnError (This parameter is only available for Session State Provider) [true|false] 
+Only way to provide this parameter is either through web.config or through AppSettings. 
+
 Whether or not to throw an exception when some error occurs. The default is true. 
 
 When we talk to developers about the current available ASP.NET session state providers, one of the top complaints is that with the current available session state providers, if an error occurs during a session operation, the session state provider will throw an exception, which will blow up the entire application. 
@@ -107,6 +115,8 @@ We want to address this in a way that it won’t surprise existing ASP.NET sessi
 If you set throwOnError to false, then instead of throwing an exception when some error occurs, it will fail silently. If you need to check if there was some error and if there was one, what the exception was, you can check it using static property "Microsoft.Web.Redis.RedisSessionStateProvider.LastException"
 
 #### retryTimeoutInMilliseconds (This parameter is only available for Session State Provider) [number] 
+Only way to provide this parameter is either through web.config or through AppSettings. 
+
 How long it will retry when an operation fails. Default is 5000.
 retrytimeoutInMilliseconds should be higher that operationTimeoutinMilliseonds, otherwise the provider won't retry.
 
