@@ -134,3 +134,46 @@ If you set retryTimeoutInMilliseconds to a number, say 5000, then when a session
 
 If you don’t think you need retry (like when you are running the Redis server on the same machine as your application) or if you want to handle the retry logic yourself, you can just make it 0.
 
+#### redisSerializerType [String] 
+By default, the serialization to store the values on Redis, is done in a binary format provided by the [BinaryFormatter](https://msdn.microsoft.com/en-us/library/system.runtime.serialization.formatters.binary.binaryformatter(v=vs.110).aspx) class.
+
+But if you need a different serialization mechanism, you can use the 'redisSerializerType' parameter to specify the [assembly qualified type name](https://msdn.microsoft.com/en-us/library/system.type.assemblyqualifiedname(v=vs.110).aspx#Anchor_1) of a class that implements ISerializable and has the custom logic to serialize/deserialize the values.
+
+For example, a Json serializer using [JSON.NET](http://www.newtonsoft.com/json):
+
+	namespace MyCompany.Redis
+	{
+		public class JsonSerializer : ISerializer
+		{
+			private static JsonSerializerSettings _settings = new JsonSerializerSettings() { TypeNameHandling = TypeNameHandling.All };
+
+			public byte[] Serialize(object data)
+			{
+				return Encoding.UTF8.GetBytes(JsonConvert.SerializeObject(data, _settings));
+			}
+
+			public object Deserialize(byte[] data)
+			{
+				if (data == null)
+				{
+					return null;
+				}
+				return JsonConvert.DeserializeObject(Encoding.UTF8.GetString(data), _settings);
+			}
+		}
+	}
+
+Assuming this class is defined in an assembly with name "MyCompanyDll", you can set the parameter 'redisSerializerType':
+
+    <sessionState mode="Custom" customProvider="MySessionStateStore">
+        <providers>
+            <add type = "Microsoft.Web.Redis.RedisSessionStateProvider"
+                 name = "MySessionStateStore"
+                 redisSerializerType = "MyCompany.Redis.JsonSerializer,MyCompanyDll"
+                 ... />
+        </providers>
+    </sessionState>
+
+
+
+
