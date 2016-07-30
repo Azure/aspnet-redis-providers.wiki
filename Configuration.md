@@ -137,7 +137,7 @@ If you don’t think you need retry (like when you are running the Redis server 
 #### redisSerializerType [String] 
 By default, the serialization to store the values on Redis, is done in a binary format provided by the [BinaryFormatter](https://msdn.microsoft.com/en-us/library/system.runtime.serialization.formatters.binary.binaryformatter(v=vs.110).aspx) class.
 
-But if you need a different serialization mechanism, you can use the 'redisSerializerType' parameter to specify the [assembly qualified type name](https://msdn.microsoft.com/en-us/library/system.type.assemblyqualifiedname(v=vs.110).aspx#Anchor_1) of a class that implements ISerializable and has the custom logic to serialize/deserialize the values.
+But if you need a different serialization mechanism, you can use the 'redisSerializerType' parameter to specify the [assembly qualified type name](https://msdn.microsoft.com/en-us/library/system.type.assemblyqualifiedname(v=vs.110).aspx#Anchor_1) of a class that implements Microsoft.Web.Redis.ISerializer and has the custom logic to serialize/deserialize the values.
 
 For example, a Json serializer using [JSON.NET](http://www.newtonsoft.com/json):
 
