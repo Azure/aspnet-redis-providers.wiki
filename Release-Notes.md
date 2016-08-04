@@ -2,6 +2,15 @@ Below is a summary of the the main features/bug fixes in the most recent release
 
 ## Session State Provider Release Notes
 
+### v2.2.1
+Issues fixed.
+https://github.com/Azure/aspnet-redis-providers/issues/2
+https://github.com/Azure/aspnet-redis-providers/issues/10
+
+Merged following pull request.
+https://github.com/Azure/aspnet-redis-providers/pull/26
+https://github.com/Azure/aspnet-redis-providers/pull/3
+
 ### v2.2.0
 Redis ConnectionString ('connectionString') can be provided in the following ways:
 You can use only one of the following: 'connectionString' OR 'settingsClassName' to provide connection string.
@@ -26,6 +35,13 @@ V2.* versions of this package contain a **breaking change** from '1.*' versions 
 [Details and migration information](https://github.com/Azure/aspnet-redis-providers/wiki/v2.0.0-Breaking-Change-Details)
 
 ## Output Cache Provider Release Notes
+
+### v1.7.1
+Issues fixed.
+https://github.com/Azure/aspnet-redis-providers/issues/39
+
+Merged following pull request.
+https://github.com/Azure/aspnet-redis-providers/pull/31
 
 ### v1.6.6
 Updated StackExchange.Redis.StrongName to version 1.0.488 from 1.0.481. 
