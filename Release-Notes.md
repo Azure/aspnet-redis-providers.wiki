@@ -4,10 +4,12 @@ Below is a summary of the the main features/bug fixes in the most recent release
 
 ### v2.2.1
 Issues fixed.
+
 https://github.com/Azure/aspnet-redis-providers/issues/2
 https://github.com/Azure/aspnet-redis-providers/issues/10
 
 Merged following pull request.
+
 https://github.com/Azure/aspnet-redis-providers/pull/26
 https://github.com/Azure/aspnet-redis-providers/pull/3
 
@@ -38,9 +40,11 @@ V2.* versions of this package contain a **breaking change** from '1.*' versions 
 
 ### v1.7.1
 Issues fixed.
+
 https://github.com/Azure/aspnet-redis-providers/issues/39
 
 Merged following pull request.
+
 https://github.com/Azure/aspnet-redis-providers/pull/31
 
 ### v1.6.6
