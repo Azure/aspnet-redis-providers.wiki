@@ -4,7 +4,9 @@ Below is a summary of the the main features/bug fixes in the most recent release
 
 ### v2.2.2
 This contains custom/extensible serialization/deserialization mechanism
+
 Issues fixed: https://github.com/Azure/aspnet-redis-providers/issues/29
+
 Merged following pull request: https://github.com/Azure/aspnet-redis-providers/pull/38
 
 ### v2.2.1
@@ -47,7 +49,9 @@ V2.* versions of this package contain a **breaking change** from '1.*' versions 
 
 ### v1.7.2
 This contains custom/extensible serialization/deserialization mechanism
+
 Issues fixed: https://github.com/Azure/aspnet-redis-providers/issues/29
+
 Merged following pull request: https://github.com/Azure/aspnet-redis-providers/pull/38
 
 ### v1.7.1
