@@ -2,6 +2,11 @@ Below is a summary of the the main features/bug fixes in the most recent release
 
 ## Session State Provider Release Notes
 
+### v2.2.2
+This contains custom/extensible serialization/deserialization mechanism
+Issues fixed: https://github.com/Azure/aspnet-redis-providers/issues/29
+Merged following pull request: https://github.com/Azure/aspnet-redis-providers/pull/38
+
 ### v2.2.1
 Issues fixed.
 
@@ -39,6 +44,11 @@ V2.* versions of this package contain a **breaking change** from '1.*' versions 
 [Details and migration information](https://github.com/Azure/aspnet-redis-providers/wiki/v2.0.0-Breaking-Change-Details)
 
 ## Output Cache Provider Release Notes
+
+### v1.7.2
+This contains custom/extensible serialization/deserialization mechanism
+Issues fixed: https://github.com/Azure/aspnet-redis-providers/issues/29
+Merged following pull request: https://github.com/Azure/aspnet-redis-providers/pull/38
 
 ### v1.7.1
 Issues fixed.
