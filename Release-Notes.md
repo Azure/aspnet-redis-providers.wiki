@@ -3,15 +3,11 @@ Below is a summary of the the main features/bug fixes in the most recent release
 ## Session State Provider Release Notes
 
 ### v2.2.3
-Updated StackExchange.Redis as part of one of the pull request merged.
-
+Updated StackExchange.Redis as part of one of the pull request merged. 
 Merged following pull request: 
-
-https://github.com/Azure/aspnet-redis-providers/pull/43
-
-https://github.com/Azure/aspnet-redis-providers/pull/47
-
-https://github.com/Azure/aspnet-redis-providers/pull/47
+https://github.com/Azure/aspnet-redis-providers/pull/43 
+https://github.com/Azure/aspnet-redis-providers/pull/47 
+https://github.com/Azure/aspnet-redis-providers/pull/53 
 
 ### v2.2.2
 This contains custom/extensible serialization/deserialization mechanism
@@ -59,11 +55,11 @@ V2.* versions of this package contain a **breaking change** from '1.*' versions 
 ## Output Cache Provider Release Notes
 
 ### v1.7.3
-Updated StackExchange.Redis as part of one of the pull request merged.
+Updated StackExchange.Redis as part of one of the pull request merged. 
 Merged following pull request: 
-https://github.com/Azure/aspnet-redis-providers/pull/43
-https://github.com/Azure/aspnet-redis-providers/pull/47
-https://github.com/Azure/aspnet-redis-providers/pull/47
+https://github.com/Azure/aspnet-redis-providers/pull/43 
+https://github.com/Azure/aspnet-redis-providers/pull/47  
+https://github.com/Azure/aspnet-redis-providers/pull/53 
 
 ### v1.7.2
 This contains custom/extensible serialization/deserialization mechanism
