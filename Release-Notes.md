@@ -10,24 +10,18 @@ https://github.com/Azure/aspnet-redis-providers/pull/47
 https://github.com/Azure/aspnet-redis-providers/pull/53   
 
 ### v2.2.2
-This contains custom/extensible serialization/deserialization mechanism
-
-Issues fixed: https://github.com/Azure/aspnet-redis-providers/issues/29
-
-Merged following pull request: https://github.com/Azure/aspnet-redis-providers/pull/38
+This contains custom/extensible serialization/deserialization mechanism  
+Issues fixed: https://github.com/Azure/aspnet-redis-providers/issues/29  
+Merged following pull request: https://github.com/Azure/aspnet-redis-providers/pull/38  
 
 ### v2.2.1
-Issues fixed.
+Issues fixed.  
+https://github.com/Azure/aspnet-redis-providers/issues/2  
+https://github.com/Azure/aspnet-redis-providers/issues/10  
 
-https://github.com/Azure/aspnet-redis-providers/issues/2
-
-https://github.com/Azure/aspnet-redis-providers/issues/10
-
-Merged following pull request.
-
-https://github.com/Azure/aspnet-redis-providers/pull/26
-
-https://github.com/Azure/aspnet-redis-providers/pull/3
+Merged following pull request.  
+https://github.com/Azure/aspnet-redis-providers/pull/26  
+https://github.com/Azure/aspnet-redis-providers/pull/3  
 
 ### v2.2.0
 Redis ConnectionString ('connectionString') can be provided in the following ways:
@@ -62,20 +56,16 @@ https://github.com/Azure/aspnet-redis-providers/pull/47
 https://github.com/Azure/aspnet-redis-providers/pull/53   
 
 ### v1.7.2
-This contains custom/extensible serialization/deserialization mechanism
-
-Issues fixed: https://github.com/Azure/aspnet-redis-providers/issues/29
-
-Merged following pull request: https://github.com/Azure/aspnet-redis-providers/pull/38
+This contains custom/extensible serialization/deserialization mechanism  
+Issues fixed: https://github.com/Azure/aspnet-redis-providers/issues/29  
+Merged following pull request: https://github.com/Azure/aspnet-redis-providers/pull/38  
 
 ### v1.7.1
-Issues fixed.
+Issues fixed.  
+https://github.com/Azure/aspnet-redis-providers/issues/39  
 
-https://github.com/Azure/aspnet-redis-providers/issues/39
-
-Merged following pull request.
-
-https://github.com/Azure/aspnet-redis-providers/pull/31
+Merged following pull request.  
+https://github.com/Azure/aspnet-redis-providers/pull/31  
 
 ### v1.6.6
 Updated StackExchange.Redis.StrongName to version 1.0.488 from 1.0.481. 
