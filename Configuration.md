@@ -55,7 +55,7 @@ This value will be used to set 'SyncTimeout' when creating StackExchange.Redis.C
 Example 1:
     
     <connectionStrings>
-        <add name="MyRedisConnectionString" connectionString="mycache.redis.cache.windows.net:6380,password=DabHPh21v1NBNB3+oVD8Onkzl0E9NvSQ3Uh07TaEknE=,ssl=True,abortConnect=False" />
+        <add name="MyRedisConnectionString" connectionString="mycache.redis.cache.windows.net:6380,password=actual access key,ssl=True,abortConnect=False" />
     </connectionStrings>
 
 In web.config use above key as parameter value instead of actual value.  
@@ -71,7 +71,7 @@ In web.config use above key as parameter value instead of actual value.
 Example 2:
     
     <appSettings>
-        <add key="MyRedisConnectionString" value="mycache.redis.cache.windows.net:6380,password=DabHPh21v1NBNB3+oVD8Onkzl0E9NvSQ3Uh07TaEknE=,ssl=True,abortConnect=False" />
+        <add key="MyRedisConnectionString" value="mycache.redis.cache.windows.net:6380,password=actual access key,ssl=True,abortConnect=False" />
     </appSettings>
 
 In web.config use above key as parameter value instead of actual value.  
@@ -90,7 +90,7 @@ Example 3:
         <providers>
             <add type = "Microsoft.Web.Redis.RedisSessionStateProvider"
                  name = "MySessionStateStore" 
-                 connectionString = "mycache.redis.cache.windows.net:6380,password=DabHPh21v1NBNB3+oVD8Onkzl0E9NvSQ3Uh07TaEknE=,ssl=True,abortConnect=False"/>
+                 connectionString = "mycache.redis.cache.windows.net:6380,password=actual access key,ssl=True,abortConnect=False"/>
         </providers>
     </sessionState>
 
