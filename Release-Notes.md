@@ -2,6 +2,9 @@ Below is a summary of the the main features/bug fixes in the most recent release
 
 ## Session State Provider Release Notes
 
+### v2.2.5
+https://github.com/Azure/aspnet-redis-providers/issues/69
+
 ### v2.2.4
 Lazy deserialize of session data: Deserialize session data only when accessed by application and not when fetched from Redis. As well as, Updated StackExchange.Redis.   
 Issues fixed: https://github.com/Azure/aspnet-redis-providers/issues/46  
@@ -51,6 +54,9 @@ V2.* versions of this package contain a **breaking change** from '1.*' versions 
 [Details and migration information](https://github.com/Azure/aspnet-redis-providers/wiki/v2.0.0-Breaking-Change-Details)
 
 ## Output Cache Provider Release Notes
+
+### v1.7.5
+https://github.com/Azure/aspnet-redis-providers/issues/69
 
 ### v1.7.4
 Updated StackExchange.Redis.   
