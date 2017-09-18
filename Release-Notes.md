@@ -1,6 +1,6 @@
 Below is a summary of the the main features/bug fixes in the most recent releases.
 
-`Note:` .NET 4.0 support is not supported on StackExchange.Redis.StorngName 1.2.3 and higher; if you need .NET 4.0, please stick with 1.2.1.
+`Note:` .NET 4.0 is not supported on StackExchange.Redis.StorngName 1.2.3 and higher; if you need .NET 4.0, please stick with 1.2.1.
 
 ## Session State Provider Release Notes
 
