@@ -5,7 +5,7 @@ Below is a summary of the the main features/bug fixes in the most recent release
 ## Session State Provider Release Notes
 
 ### v2.2.6
-In case of stack exchange redis connection multiplexer going into bad state recreate it. Also, this is probably the last release that supports .NET 4.0. 
+Recreate stack exchange redis connection multiplexer, if it goes into bad state. Also, this is probably the last release that supports .NET 4.0. 
 
 ### v2.2.5
 https://github.com/Azure/aspnet-redis-providers/issues/69
@@ -61,7 +61,9 @@ V2.* versions of this package contain a **breaking change** from '1.*' versions 
 ## Output Cache Provider Release Notes
 
 ### v1.7.5
-In case of stack exchange redis connection multiplexer going into bad state recreate it. Also, this is probably the last release that supports .NET 4.0.### v1.7.5
+Recreate stack exchange redis connection multiplexer, if it goes into bad state. Also, this is probably the last release that supports .NET 4.0. 
+
+### v1.7.5
 https://github.com/Azure/aspnet-redis-providers/issues/69
 
 ### v1.7.4
