@@ -60,7 +60,7 @@ V2.* versions of this package contain a **breaking change** from '1.*' versions 
 
 ## Output Cache Provider Release Notes
 
-### v1.7.5
+### v1.7.6
 Recreate stack exchange redis connection multiplexer, if it goes into bad state. Also, this is probably the last release that supports .NET 4.0. 
 
 ### v1.7.5
