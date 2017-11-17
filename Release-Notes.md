@@ -5,18 +5,18 @@ Below is a summary of the the main features/bug fixes in the most recent release
 ## Session State Provider Release Notes
 
 ### v3.0.0-Preview
-`Note:` Lowest supported version is .net 4.5.2. If you are using version lower than this please use older version.
+`Note:` Lowest supported version is .net 4.5.2. If you are using .net 4.0, 4.5.0 or 4.5.1, then please use an older version of Session State Provider (i.e. 2.x).
 
-This package is in preview as it is created on top of Async API and it has some major changes. 
+This package is in preview as version 3.0.0 is created on top of the new ASP.Net _async_ session state module, and so it has some major changes. 
 
-This package supports lock free session state provide with .net 4.6.2 or higher. To use session state in lock free mode please include following setting into your web.config. If you want to use session state as usual (with locks) then no additional setting needed. 
+This package supports lock-free session state provide with .net 4.6.2 or higher. To use session state in lock-free mode please include the following setting in your web.config. If you want to continue to use session state with locks, then no web.config changes are needed.
  
     <appSettings>
         <add key="aspnet:AllowConcurrentRequestsPerSession" value="true"/>
     </appSettings>
 
 ### v2.2.6
-Recreate stack exchange redis connection multiplexer, if it goes into bad state. Also, this is probably the last release that supports .NET 4.0. 
+Recreate stack exchange redis connection multiplexer, if it goes into a bad state. Also, this is probably the last release that supports .NET 4.0. 
 
 ### v2.2.5
 https://github.com/Azure/aspnet-redis-providers/issues/69
