@@ -175,7 +175,7 @@ Assuming this class is defined in an assembly with name "MyCompanyDll", you can 
     </sessionState>
 
 #### lock-free session state
-`Note:` Lock-free session state provider is only supported by Microsoft.Web.RedisSessionStateProvider NuGet version v3.0.0-Preview or higher. Also, Lowest supported .net version is .net 4.5.2. If you are using .net 4.0, 4.5.0 or 4.5.1, then please use an older version of Session State Provider (i.e. 2.x).
+`Note:` Lock-free session state provider is only supported by Microsoft.Web.RedisSessionStateProvider NuGet version v3.0.0-Preview or higher. 
 
 It supports lock-free session state provide with .net 4.6.2 or higher. To use session state in lock-free mode please include the following setting in your web.config. If you want to continue to use session state with locks, then no web.config changes are needed.
  
