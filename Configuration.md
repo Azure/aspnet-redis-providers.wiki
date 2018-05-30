@@ -25,6 +25,12 @@ In web.config use above key as parameter value instead of actual value. For exam
         </providers>
     </sessionState>`
 
+#### system.web/httpRuntime/executionTimeout 
+This value is used as request timeout and we use it to put expiry time on lock taken by any request. Check [this](https://msdn.microsoft.com/en-us/library/ms178587.aspx#Anchor_1) to understand what locking means. Check [this](https://msdn.microsoft.com/en-us/library/e1f13641(v=vs.100).aspx) to understand how to set executionTimeout and what is default value.
+
+#### system.web/sessionState/timeout
+This value is used as session timeout and we use it to put expiry time on session data inside redis. Check [this](https://msdn.microsoft.com/en-us/library/h6bb9cz9(v=vs.100).aspx) to understand how to set timeout and what is default value.
+
 #### host [String]
 The IP address or host name of your Redis server. By default it’s localhost. 
  
