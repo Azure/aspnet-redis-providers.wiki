@@ -4,9 +4,13 @@ Below is a summary of the the main features/bug fixes in the most recent release
 
 ## Session State Provider Release Notes
 
-### v3.0.0-Preview
 `Note:` Lowest supported version is .net 4.5.2. If you are using .net 4.0, 4.5.0 or 4.5.1, then please use an older version of Session State Provider (i.e. 2.x).
 
+### v3.0.1
+Issues fixed.  
+https://github.com/Azure/aspnet-redis-providers/issues/80
+
+### v3.0.0-Preview
 This package is in preview as version 3.0.0 is created on top of the new ASP.Net _async_ session state module, and so it has some major changes. 
 
 This package supports lock-free session state provide with .net 4.6.2 or higher. To use session state in lock-free mode please include the following setting in your web.config. If you want to continue to use session state with locks, then no web.config changes are needed.
@@ -16,7 +20,7 @@ This package supports lock-free session state provide with .net 4.6.2 or higher.
     </appSettings>
 
 ### v2.2.6
-Recreate stack exchange redis connection multiplexer, if it goes into a bad state. Also, this is probably the last release that supports .NET 4.0. 
+Recreate stack exchange redis connection multiplexer, if it goes into a bad state. Also, this is the last release that supports .NET 4.0. 
 
 ### v2.2.5
 https://github.com/Azure/aspnet-redis-providers/issues/69
@@ -71,8 +75,13 @@ V2.* versions of this package contain a **breaking change** from '1.*' versions 
 
 ## Output Cache Provider Release Notes
 
+`Note:` Lowest supported version is .net 4.5.2. If you are using .net 4.0, 4.5.0 or 4.5.1, then please use an older version of Output Cache Provider (i.e. 1.x).
+
+### v2.0.0-Preview
+This package is in preview as version 2.0.0 is created on top of the new ASP.Net _async_ output cache module, and so it has some major changes. 
+
 ### v1.7.6
-Recreate stack exchange redis connection multiplexer, if it goes into bad state. Also, this is probably the last release that supports .NET 4.0. 
+Recreate stack exchange redis connection multiplexer, if it goes into bad state. Also, this is the last release that supports .NET 4.0. 
 
 ### v1.7.5
 https://github.com/Azure/aspnet-redis-providers/issues/69
