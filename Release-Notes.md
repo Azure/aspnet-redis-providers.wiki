@@ -4,7 +4,7 @@ Below is a summary of the the main features/bug fixes in the most recent release
 
 ## Session State Provider Release Notes
 
-`Note:` Lowest supported version is .net 4.5.2. If you are using .net 4.0, 4.5.0 or 4.5.1, then please use an older version of Session State Provider (i.e. 2.x).
+`Note:` For 3.x and above version of Session State Provider, lowest supported .net version is 4.5.2. If you are using .net 4.0, 4.5.0 or 4.5.1, then please use an older version of Session State Provider (i.e. 2.x).
 
 ### v3.0.1
 Issues fixed.  
@@ -75,7 +75,7 @@ V2.* versions of this package contain a **breaking change** from '1.*' versions 
 
 ## Output Cache Provider Release Notes
 
-`Note:` Lowest supported version is .net 4.5.2. If you are using .net 4.0, 4.5.0 or 4.5.1, then please use an older version of Output Cache Provider (i.e. 1.x).
+`Note:` For 2.x and above version of Output Cache Provider, lowest supported .net version is 4.5.2. If you are using .net 4.0, 4.5.0 or 4.5.1, then please use an older version of Output Cache Provider (i.e. 1.x).
 
 ### v2.0.0-Preview
 This package is in preview as version 2.0.0 is created on top of the new ASP.Net _async_ output cache module, and so it has some major changes. 
