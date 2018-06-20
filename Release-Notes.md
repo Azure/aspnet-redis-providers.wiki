@@ -8,8 +8,7 @@ Below is a summary of the the main features/bug fixes in the most recent release
 `Note:` For 3.x and above version of Session State Provider, lowest supported .net version is 4.5.2. If you are using .net 4.0, 4.5.0 or 4.5.1, then please use an older version of Session State Provider (i.e. 2.x).
 
 ### v3.0.2
-Issues fixed: https://github.com/Azure/aspnet-redis-providers/issues/80
-Details: It was marking unchanged data as modified during SetAndReleaseItemExclusive. 
+[Provider throws InvalidOperationException at random timing](https://github.com/Azure/aspnet-redis-providers/issues/80)
 
 ### v3.0.0-Preview
 This package is in preview as version 3.0.0 is created on top of the new ASP.Net _async_ session state module, and so it has some major changes. 
