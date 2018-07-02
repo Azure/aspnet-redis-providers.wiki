@@ -1,6 +1,6 @@
 Below is a summary of the the main features/bug fixes in the most recent releases.
 
-`Note:` Currently, Session State Provider and Output Cache Provider do not support .NET Core.
+`Note:` For .NET Core check [this](https://github.com/Azure/aspnet-redis-providers/wiki/Configuration#using-session-state-with-aspnet-core).
 `Note:` .NET 4.0 is not supported on StackExchange.Redis.StorngName version 1.2.3 and higher; if you need .NET 4.0, please stick with 1.2.1.
 
 ## Session State Provider Release Notes

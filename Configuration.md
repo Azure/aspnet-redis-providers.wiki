@@ -195,3 +195,11 @@ It supports lock-free session state provide with .net 4.6.2 or higher. To use se
     <appSettings>
         <add key="aspnet:AllowConcurrentRequestsPerSession" value="true"/>
     </appSettings>
+
+## Using Session State with ASP.NET Core
+
+Session works very differently in .net core as compare to normal .net. For more information look at following links.
+
+[Configure session state](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/app-state?view=aspnetcore-2.1#configure-session-state)
+
+[Using a Redis distributed cache](https://docs.microsoft.com/en-us/aspnet/core/performance/caching/distributed?view=aspnetcore-2.1#using-a-redis-distributed-cache)
