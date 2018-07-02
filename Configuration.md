@@ -198,7 +198,7 @@ It supports lock-free session state provide with .net 4.6.2 or higher. To use se
 
 ## Using Session State with ASP.NET Core
 
-Session works very differently in .net core as compare to normal .net. For more information look at following links.
+Session works very differently in .NET Core as compared to the standard version of .NET. For more information look at the following links.
 
 [Configure session state](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/app-state?view=aspnetcore-2.1#configure-session-state)
 
