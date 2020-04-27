@@ -5,7 +5,11 @@ Below is a summary of the the main features/bug fixes in the most recent release
 
 ## Session State Provider Release Notes
 
-`Note:` For 3.x and above version of Session State Provider, lowest supported .net version is 4.5.2. If you are using .net 4.0, 4.5.0 or 4.5.1, then please use an older version of Session State Provider (i.e. 2.x).
+`Note:` v4.0+ requires .NET Framework 4.6.2 or higher. v3.0+ requires .NET Framework 4.5.2 or higher. If you are using .net 4.0, 4.5.0 or 4.5.1, then please use an older version of Session State Provider (i.e. 2.x).
+
+
+### Session State v4.0.1, Output Cache v3.0.1
+Updates .NET target framework to 4.6.2, StackExchange.Redis to v2.0.519. Removes all 4.5.2 support/code.
 
 ### v3.0.2
 [Provider throws InvalidOperationException at random timing](https://github.com/Azure/aspnet-redis-providers/issues/80)
